@@ -1,89 +1,103 @@
-# RUMIVERSE — Rekayasa Perangkat Lunak, Autonomous AI & Applied Eco-Systems
+# RUMIVERSE — Company Profile Studio Rekayasa Perangkat Lunak, Autonomous AI & Applied Eco-Systems
 
-> **Boutique Precision Systems Studio**  
-> Lokasi: Lumajang, Jawa Timur, Indonesia (`8°08'S 113°13'E`)  
-> Founder / Systems Architect: **Abu Devis J.R.**
-
----
-
-## 📌 Ringkasan Proyek
-
-**RUMIVERSE** adalah portofolio editorial dan dokumentasi rekayasa sistem terpadu yang menjembatani aplikasi perangkat lunak modern, otomatisasi agen AI mandiri, dan instrumentasi perangkat fisik di lapangan (*Living Lab Lumajang*).
-
-Aplikasi web ini dirancang dengan estetika minimalis editorial (*Swiss architecture / Kinfolk / Stripe Press style*), mengedepankan keterbacaan data yang jujur, tipografi presisi, dan nihil retorika AI generik.
+**Tugas Proyek Semester 1 — TRPL (Teknologi Rekayasa Perangkat Lunak)**  
+**Nama Mahasiswa:** Abu Devis Jalaluddin Rumi  
+**NIM:** 260558302012  
+**Repository:** `project-company-profile-abudevis-260558302012`  
+**Live Demo:** [https://rumiverse.devisrumi.my.id/](https://rumiverse.devisrumi.my.id/)
 
 ---
 
-## 🏛 Tiga Sayap Rekayasa (Engineering Wings)
+## Deskripsi Singkat
 
-1. **Pilar 01 · Full-Stack Digital Platforms (Web & Mobile)**
-   - Perancangan antarmuka modular (*Design System v1.0*).
-   - Dasbor pemantauan operasional waktu-nyata (*real-time WebSocket & REST API*).
-   - Aplikasi mobile companion terintegrasi.
-   - Jurnal Editorial: `Pillar1JournalModal.tsx`.
+**RUMIVERSE** (*Boutique Precision Systems Studio*) adalah aplikasi web company profile berbasis **React 19**, **TypeScript**, **Tailwind CSS v4**, dan **Vite 8** yang menyajikan identitas studio, dokumentasi tiga pilar rekayasa, cetak biru *Living Lab Lumajang*, serta simulasi interaktif estimasi efisiensi operasional.
 
-2. **Pilar 02 · Autonomous AI Workforce**
-   - Orkestrasi gugus agen mandiri (*Multi-Agent Swarm Deliberation*).
-   - Pipa pemrosesan dokumen dan ekstraksi OCR tanpa prompt monolitik rapuh.
-   - Otomasi pengiriman laporan eksekutif 1 halaman PDF & notifikasi ringkas WhatsApp.
-   - Konsol telemetri live (*No Black Box*) dengan batas kendali manusia (*Human-in-the-Loop* $\ge 85\%$).
-   - Jurnal Editorial: `Pillar2JournalModal.tsx`.
+Website ini dirancang dengan pendekatan estetika minimalis editorial (*Warm Paper* `#F4F3EF`, *Obsidian Ink* `#121311`, dan aksen *Forest Green* `#1B3B2B`), tipografi presisi (`Syne`, `Plus Jakarta Sans`, `JetBrains Mono`), serta optimasi performa modern menggunakan *code-splitting* (`React.lazy`), aset terkompresi `.webp`, dan metadata SEO/Open Graph lengkap.
 
-3. **Pilar 03 · Cyber-Physical Systems (Applied IoT & Living Lab)**
-   - Integrasi kode perangkat lunak ke sensor fisik, akuakultur, dan peternakan di Lumajang.
-   - Kotak instrumen cuaca bersertifikasi **IP66**, pemutus arus MCB, dan modul isolasi optik.
-   - Filtrasi ganda hidrolik (pasir silika & karbon aktif) dan manifold dosing otomatis.
-   - Jurnal Editorial: `Pillar3JournalModal.tsx`.
+## Fitur & Bagian Utama
 
----
+- **Navigasi & Preloader Editorial (`Preloader`, `TopBar`)**: Animasi pembuka halus dan navigasi responsif dengan akses cepat ke formulir konsultasi.
+- **Hero & Profil Studio (`HeroSection`, `AboutSection`)**: Visual utama berprioritas tinggi, indikator telemetri studio, dan narasi kapabilitas inti.
+- **Tiga Pilar Rekayasa & Jurnal Interaktif (`PillarsSection`, `Pillar1–3JournalModal`)**:
+  1. **Pilar 01 · Full-Stack Digital Platforms (Web & Mobile)** — Sistem desain modular, dasbor pemantauan *real-time*, dan aplikasi pendamping.
+  2. **Pilar 02 · Autonomous AI Workforce** — Orkestrasi multi-agen AI, ekstraksi dokumen, dan kendali *Human-in-the-Loop* (≥ 85%).
+  3. **Pilar 03 · Cyber-Physical Systems (Applied IoT & Living Lab)** — Integrasi sensor lapangan, proteksi perangkat keras IP66, dan otomasi hidrolik.
+- **Masterplan Living Lab Lumajang (`MasterplanSection`)**: Visualisasi cetak biru ekosistem *Smart Integrated Eco-Farm* bersiklus tertutup (*Zero Organic Waste*: Smart Coop → Biokonversi Maggot BSF → Akuakultur → Hidroponik & Mina Padi → Mikrogrid Mandiri).
+- **Simulasi Sektor Interaktif (`SectorSimulationSection`)**: Kalkulator metrik lintas 3 vertikal sektor dengan kalkulasi dinamis yang teruji oleh *unit test* (`src/utils/ecosystemData.ts`).
+- **Alur Kolaborasi, Keamanan & Profil Pendiri (`EngagementRoadmapSection`, `SecurityReliabilityBar`, `ExecutiveProfileSection`)**: Tahapan kerja proyek, standar keandalan sistem, dan profil arsitek utama.
+- **Modal Konsultasi (`AppointmentModal`)**: Formulir pengajuan konsultasi dengan pilihan fokus layanan otomatis serta validasi input.
 
-## 🗺 Living Lab Lumajang: Smart Integrated Eco-Farm
+## Teknologi yang Digunakan
 
-Fasilitas riset lapangan terpadu di Lumajang dengan prinsip siklus tertutup (*Zero Organic Waste*):
-- **Kandang Ayam Smart Coop & Ruminansia** $\rightarrow$ Kotoran organik segar dialirkan langsung.
-- **Biokonversi Maggot BSF** $\rightarrow$ Larva bernutrisi tinggi (42% protein kasar) untuk pakan ayam & ikan.
-- **Kolam Akuakultur & Rumah Walet** $\rightarrow$ Air kaya nitrat dipompa ke rak hidroponik & mina padi.
-- **Hidroponik Bertingkat & Sawah Mina Padi** $\rightarrow$ Pemurnian air kembali ke kolam minum ternak.
-- **Mikrogrid Mandiri Energi** $\rightarrow$ Panel surya fotovoltaik, kincir angin mini, dan turbin piko/mikrohidro BioDAS.
+- **Frontend Framework**: React 19 (`^19.0.1`), TypeScript (`^7.0.2`)
+- **Styling & Desain**: Tailwind CSS v4 (`^4.3.3`), Google Fonts (`Syne`, `Plus Jakarta Sans`, `JetBrains Mono`)
+- **Animasi & Ikon**: Motion (`motion/react` `^12.23.24`), Lucide React (`^0.546.0`)
+- **Bundler & Dev Server**: Vite 8 (`^8.3.0`), `esbuild`
+- **Pengujian Otomatis**: Node Test Runner dengan `tsx` (`npm test` — 7/7 tests passed)
+- **SEO & Deployment**: `vercel.json`, `netlify.toml`, `public/_redirects`, `robots.txt`, `sitemap.xml`, dan Open Graph card (`public/og-image.jpg`)
 
----
+## Struktur Folder
 
-## 🛠 Teknologi yang Digunakan
+```text
+project-company-profile-abudevis-260558302012/
+├── public/                     # Aset statis publik (favicon.svg, og-image.jpg, robots.txt, sitemap.xml)
+├── scripts/                    # Skrip bantu generator banner Open Graph (generate_og_banner.py)
+├── src/
+│   ├── assets/                 # Font & gambar teroptimasi (.webp) per pilar & masterplan
+│   ├── components/             # Komponen UI modular (Hero, Pillars, Masterplan, Simulation, Modals, dll.)
+│   ├── hooks/                  # Custom React hooks (useBodyScrollLock, useReveal)
+│   ├── utils/                  # Data ekosistem, validasi konsultasi & unit test (ecosystemData.test.ts)
+│   ├── App.tsx                 # Root komponen aplikasi & lazy loading section
+│   ├── index.css               # Konfigurasi Tailwind CSS v4 & utility styling
+│   └── main.tsx                # Entry point React DOM
+├── index.html                  # Template HTML utama & metadata SEO / Open Graph
+├── netlify.toml                # Konfigurasi deployment Netlify
+├── package.json                # Daftar dependensi & skrip npm
+├── tsconfig.json               # Konfigurasi TypeScript
+├── vercel.json                 # Konfigurasi deployment Vercel
+├── vite.config.ts              # Konfigurasi Vite 8 & chunk splitting
+├── CHANGELOG.md                # Catatan riwayat perubahan proyek
+├── LICENSE                     # Lisensi MIT
+└── README.md                   # Dokumentasi proyek
+```
 
-- **Frontend:** React 19, TypeScript, Tailwind CSS v4, Motion (`motion/react`), Lucide React.
-- **Bundler & Dev Server:** Vite 8.
-- **Protokol Lapangan:** Modbus RS485, LoRaWAN, MQTT Broker, ESP32-S3.
-- **AI Orchestration Framework:** Python pipelines, Prompt Chains, Gemini 2.5 Flash / Claude 3.7 / Local LLMs.
+## Prasyarat Sistem
 
----
+- **Node.js** `v18+` (direkomendasikan `v20+` atau `v22+`)
+- **npm** `v9+`
+- **Git**
 
-## 🚀 Memulai (Local Development)
+## Langkah Menjalankan Project
 
-### Prasyarat
-- Node.js (v18+ direkomendasikan)
-- npm atau pnpm
+1. **Clone repository**:
+   ```bash
+   git clone https://github.com/DevisRoomi/project-company-profile-abudevis-260558302012.git
+   cd project-company-profile-abudevis-260558302012
+   ```
 
-### Langkah Menjalankan
-1. Pasang dependensi:
+2. **Install dependensi**:
    ```bash
    npm install
    ```
-2. Jalankan server pengembangan lokal:
+
+3. **Jalankan server pengembangan lokal**:
    ```bash
    npm run dev
    ```
-3. Buka di peramban web:
-   ```
-   http://localhost:3000/
+   Buka di browser pada alamat: `http://localhost:3000/`
+
+4. **Build untuk produksi & pratinjau hasil build**:
+   ```bash
+   npm run build
+   npm run preview
    ```
 
-### Verifikasi Tipe Kode
-```bash
-npm run lint
-# atau: npx tsc --noEmit
-```
+5. **Verifikasi tipe TypeScript & pengujian otomatis**:
+   ```bash
+   npm run lint
+   npm test
+   ```
 
 ---
 
-## 📄 Lisensi
-Hak Cipta © 2026 RUMIVERSE / Abu Devis J.R. Seluruh hak cipta dilindungi undang-undang.
+Lisensi: [MIT](LICENSE) — © 2026 Abu Devis Jalaluddin Rumi (RUMIVERSE)
